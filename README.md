@@ -1,5 +1,7 @@
     # Angular University – Catálogo Mundial de Universidades
 
+    Aluno: Arthur Moraes de Souza
+
 Este projeto é uma aplicação web responsiva construída em **Angular** e **TypeScript** que permite consultar e catalogar informações de universidades de diversos países do mundo em tempo real. Os dados são obtidos dinamicamente da API REST pública do **Hipo Labs**.
 
 ---
